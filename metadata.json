@@ -1,0 +1,6 @@
+{
+  "name": "Mùsïç Fi",
+  "description": "A custom real-time music streaming platform using the YouTube IFrame API and a Firebase Realtime Database backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
